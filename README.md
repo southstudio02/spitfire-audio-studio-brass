@@ -69,3 +69,4 @@ Yes. Samples stream from your library drive, so keep the library on a fast SSD f
 Spitfire Audio Studio Brass is a product of Spitfire Audio Holdings Ltd. All trademarks and product names belong to their respective owners. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:3734cc41e7 -->
+
